@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environnement local
+.env
+.venv/
+venv/
+env/
+
+# Tests (pas nécessaires en prod)
+tests/
+
+# Dev
+.git/
+.gitignore
+*.md
+!README.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
